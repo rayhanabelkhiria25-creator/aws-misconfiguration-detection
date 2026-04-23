@@ -25,9 +25,6 @@ aws-cloudtrail-anomaly-detection/
 ├── notebooks/
 │   └── anomaly_detection.ipynb      # Main analysis notebook
 │
-├── report/
-│   └── cloudreport.pdf              # Full project report
-│
 ├── .gitignore
 ├── requirements.txt
 └── README.md
