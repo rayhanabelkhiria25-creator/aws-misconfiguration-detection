@@ -8,11 +8,11 @@ Cloud misconfigurations are one of the most common security challenges in cloud 
 
 ## Dataset
 
+The dataset is not included in this repository due to licensing restrictions.   
 - **Source:** [AWS CloudTrail Misconfiguration Detection Dataset](https://ieee-dataport.org/documents/misconfiguration-detection-dataset-cloud-iam-and-apis) (IEEE DataPort, 2025)
 - **Size:** 10,404 log entries, 35 raw fields per event
 - **Class imbalance:** ~5.42% misconfiguration events (1:17 ratio)
 
-> The dataset CSV is included in this repo for reproducibility. It is sourced from IEEE DataPort and is used here for academic purposes only.
 
 ## Project Structure
 
